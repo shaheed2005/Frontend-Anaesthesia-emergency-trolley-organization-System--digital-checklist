@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Anaesthesia</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_checklists">Checklists</string>
+    <string name="nav_history">History</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="nav_settings">Settings</string>
+</resources>
